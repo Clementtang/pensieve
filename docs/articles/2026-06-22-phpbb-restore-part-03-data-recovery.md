@@ -13,7 +13,7 @@ seriesIndex: 3
 
 # 資料復原，phpBB 與 WordPress 的多代升級鏈
 
-> phpBB 從 2.0 升到 3.3.15 跨 5 個 major version、WordPress 從 1.5 升到 6.9 跨十多個 schema 版本。中文編碼、附件路徑、prefix 差異、私版破圖救援，每一步怎麼做、怎麼證明資料沒掉。系列文 5 篇之 #3。
+> phpBB 從 2.0 升到 3.3.15 跨 5 個 major version、WordPress 從 1.5 升到 6.9 跨十多個 schema 版本。中文編碼、附件路徑、prefix 差異、私版破圖救援，每一步怎麼做、怎麼證明資料沒掉。系列文 6 篇之 #3。
 
 ## 兩個資料層、四個 schema 版本、3,159 個附件
 
@@ -115,4 +115,4 @@ JS 那段加了 `{ once: true }` 跟 `dataset.kbPlaceholder` 雙重 guard 防 in
 
 ---
 
-_天地日月公會論壇現在站在 [eq2.3d-olg.net/community](https://eq2.3d-olg.net/community/) 與 [eq.3d-olg.net](https://eq.3d-olg.net/)。系列文 5 篇之 #3，下一篇 #4 進部署架構。_
+_天地日月公會論壇現在站在 [eq2.3d-olg.net/community](https://eq2.3d-olg.net/community/) 與 [eq.3d-olg.net](https://eq.3d-olg.net/)。系列文 6 篇之 #3，下一篇 #4 進部署架構。_
