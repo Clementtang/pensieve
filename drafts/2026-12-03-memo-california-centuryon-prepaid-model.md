@@ -1,11 +1,13 @@
 ---
 title: "Research Memo: California Centuryon 倒閉與預付會員制的結構性風險"
-description: "以越南 California Fitness & Yoga（含高端品牌 Centuryon）2026 年停業為案例，從商業分析角度拆解預付式長期會員制為何脆弱：預收款的會計與現金流性質、新銷售補舊義務的飛輪、崩潰前夕的資訊不對稱，以及台灣、紐約、香港、新加坡、英國與越南的保障制度比較。供擴寫為商業分析文。"
+description: "越南 California Fitness & Yoga（含 Centuryon）停業與預付會員制結構性風險的研究交接備忘，已擴寫為正式文章後歸檔"
 date: 2026-12-03
 author: "Clement Tang"
 tags: ["research-memo", "預付制", "會員制", "健身產業", "商業模式", "California Fitness", "越南", "消費者保護"]
 category: memo
-status: draft
+status: archived
+related:
+  - "docs/articles/2026-12-03-california-centuryon-prepaid-membership-model.md"
 ---
 
 # Research Memo: California Centuryon 倒閉與預付會員制的結構性風險
