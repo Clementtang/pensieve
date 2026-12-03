@@ -25,7 +25,7 @@ related:
 | **狀態**       | 已發布                                                       |
 | **字數**       | 約 4,500 字                                                  |
 
-閱讀說明：事實截止於 2026 年 12 月 2 日。「公司自述」「單一來源」「口述」分別指只有公司、單一媒體或個別會員的說法；只出自會員臉書社團的說法標示「未經證實」。越南金額沿用越盾原單位。
+閱讀說明：事實截止於 2026 年 12 月 2 日。後補公司第 1000/2026/TB-CFYC 號公告（2026-11-25）作為一手來源。「公司自述」「單一來源」「口述」分別指只有公司、單一媒體或個別會員的說法；只出自會員臉書社團的說法標示「未經證實」。越南金額沿用越盾原單位。
 
 ---
 
@@ -35,7 +35,7 @@ related:
 
 這家公司在 2025 年還有約 35 至 36 間會所；2026 年 7 月，平價連鎖 Ways Station 的據點數才超過它，成為越南據點最多的健身連鎖（[VietnamBiz](https://vietnambiz.vn/chuyen-gi-dang-xay-ra-voi-chuoi-phong-tap-california-fitness-yoga-202683001359914.htm)）。2017 年 Forbes Vietnam 的專訪（經 CMG.ASIA 官網轉載）寫道，它擁有超過 15 萬名會員，「其中許多人買的是長期會籍」（[CMG.ASIA 轉載 Forbes Vietnam](https://cmg.asia/creating-a-life-enhancement-industry.html)，公司自述，單一來源）。
 
-截至 12 月 2 日，公司聲明領導層仍在經營，正與戰略夥伴談判重組，細節因保密與法律程序不公布（[VietnamFinance](https://vietnamfinance.vn/california-fitness-len-tieng-ve-viec-tai-cau-truc-sau-khi-dong-cua-co-so-cuoi-cung-va-website-d154581.html)）。法院沒有破產裁定，高端品牌 Centuryon 的獨立法人則在登記門戶上顯示「正在辦理解散手續」（[VietnamFinance](https://vietnamfinance.vn/california-fitness-tiep-tuc-bien-dong-centuryon-tai-royal-city-lam-thu-tuc-giai-the-d151848.html)）。會員預付的錢沒有退費辦法，也沒有人知道總共有多少：沒有任何官方或媒體公布未使用預付款的全國總額，也找不到經審計的 2025 至 2026 年財報。
+會所歸零前後，公司給出的官方說法並沒有改變。2026 年 11 月 25 日，加州健身瑜珈中心有限責任公司（Công ty TNHH Trung tâm Thể dục Thể hình & Yoga California）在胡志明市發出第 1000/2026/TB-CFYC 號公告，主旨是公司的資訊收受管道（公司公告影本，會員社團流傳；查無官網或新聞的公開全文連結）。公告向會員道歉，並寫明領導層仍在經營公司，正與戰略夥伴談判重組；細節因保密與法律程序無法公布。這是公司自己的主張，公告沒有列出夥伴身分、條件或時程。總經理 Dane Roy Fort 在這份公告上簽名蓋章，這只說明截至 11 月 25 日，他仍以總經理身分簽署公司文件。公告列出的官方會員熱線是 1900.6934，電郵是 [memberrelations@cali.vn](mailto:memberrelations@cali.vn)；收件地址只收信件，不接待訪客，也不辦理交易。會員社團後來流傳的 1900 69934，與這份公告及後續媒體引用的號碼相差一個數字，應視為筆誤。12 月 2 日，媒體報導官方粉絲專頁再發內容相近的聲明（[VietnamFinance](https://vietnamfinance.vn/california-fitness-len-tieng-ve-viec-tai-cau-truc-sau-khi-dong-cua-co-so-cuoi-cung-va-website-d154581.html)、[CaféF](https://cafef.vn/california-fitness-thong-bao-nong-ve-viec-tai-cau-truc-cong-bo-2-dau-moi-tiep-nhan-phan-anh-cua-hoi-vien-188261202112303466.chn)）。法院沒有破產裁定，高端品牌 Centuryon 的獨立法人則在登記門戶上顯示「正在辦理解散手續」（[VietnamFinance](https://vietnamfinance.vn/california-fitness-tiep-tuc-bien-dong-centuryon-tai-royal-city-lam-thu-tuc-giai-the-d151848.html)）。會員預付的錢沒有退費辦法，也沒有人知道總共有多少：沒有任何官方或媒體公布未使用預付款的全國總額，也找不到經審計的 2025 至 2026 年財報。
 
 這看起來像擴張過快的管理失誤。可是把台灣、香港與新加坡過去的健身房倒閉放在一起看，同一套現金流結構反覆出現。我的論點是，預付式長期會員制的脆弱，有很大一部分寫在商業模式本身。
 
@@ -96,7 +96,7 @@ related:
 
 第五是產業同步收縮。同一時期，Elite Fitness、CORE Fitness & Yoga、Citigym 也有關店或暫停營業（[Dân trí](https://dantri.com.vn/kinh-doanh/lan-song-thu-hep-chuoi-gym-lon-bai-toan-dong-tien-va-quyen-loi-hoi-vien-20261111111952703.htm)），Ways Station 則在 7 月成為據點最多的連鎖（[VietnamBiz](https://vietnambiz.vn/chuyen-gi-dang-xay-ra-voi-chuoi-phong-tap-california-fitness-yoga-202683001359914.htm)）。我的推論是，需求轉向短約與彈性付費時，預付長約就失去了銷售條件，飛輪停下的時間點也跟著提前。
 
-放大器最後反映在負債上。2026 年 10 月底，公司在胡志明市欠繳社保約 119 億越盾、在河內逾 51 億越盾（[Dân trí](https://dantri.com.vn/kinh-doanh/chuoi-california-fitness-yoga-no-thue-cham-dong-bao-hiem-hon-13-ty-dong-20261029122328922.htm)、[VietnamFinance](https://vietnamfinance.vn/california-fitness-len-tieng-ve-viec-tai-cau-truc-sau-khi-dong-cua-co-so-cuoi-cung-va-website-d154581.html)）；胡志明市稅務機關的欠稅名單顯示，截至 2026 年 9 月欠稅逾 43.5 億越盾（[Dân trí](https://dantri.com.vn/kinh-doanh/chuoi-california-fitness-yoga-no-thue-cham-dong-bao-hiem-hon-13-ty-dong-20261029122328922.htm)）。危機中，10 月底的月費方案讓未使用權益可凍結或轉換，退費沒有列為明確選項（[Dân trí](https://dantri.com.vn/kinh-doanh/lan-song-thu-hep-chuoi-gym-lon-bai-toan-dong-tien-va-quyen-loi-hoi-vien-20261111111952703.htm)），11 月 19 日與 12 月 2 日的聲明同樣沒有提出退費辦法（[Tuổi Trẻ News](https://news.tuoitre.vn/california-fitness-yoga-breaks-silence-after-gym-closures-across-vietnam-103261119161300579.htm)、[VietnamFinance](https://vietnamfinance.vn/california-fitness-len-tieng-ve-viec-tai-cau-truc-sau-khi-dong-cua-co-so-cuoi-cung-va-website-d154581.html)）。
+放大器最後反映在負債上。2026 年 10 月底，公司在胡志明市欠繳社保約 119 億越盾、在河內逾 51 億越盾（[Dân trí](https://dantri.com.vn/kinh-doanh/chuoi-california-fitness-yoga-no-thue-cham-dong-bao-hiem-hon-13-ty-dong-20261029122328922.htm)、[VietnamFinance](https://vietnamfinance.vn/california-fitness-len-tieng-ve-viec-tai-cau-truc-sau-khi-dong-cua-co-so-cuoi-cung-va-website-d154581.html)）；胡志明市稅務機關的欠稅名單顯示，截至 2026 年 9 月欠稅逾 43.5 億越盾（[Dân trí](https://dantri.com.vn/kinh-doanh/chuoi-california-fitness-yoga-no-thue-cham-dong-bao-hiem-hon-13-ty-dong-20261029122328922.htm)）。危機中，10 月底的月費方案讓未使用權益可凍結或轉換，退費沒有列為明確選項（[Dân trí](https://dantri.com.vn/kinh-doanh/lan-song-thu-hep-chuoi-gym-lon-bai-toan-dong-tien-va-quyen-loi-hoi-vien-20261111111952703.htm)），11 月 19 日粉絲專頁聲明、11 月 25 日第 1000/2026/TB-CFYC 號公告，以及 12 月 2 日媒體報導的粉絲專頁聲明，同樣沒有提出退費辦法（[Tuổi Trẻ News](https://news.tuoitre.vn/california-fitness-yoga-breaks-silence-after-gym-closures-across-vietnam-103261119161300579.htm)；公司公告影本，會員社團流傳；[VietnamFinance](https://vietnamfinance.vn/california-fitness-len-tieng-ve-viec-tai-cau-truc-sau-khi-dong-cua-co-so-cuoi-cung-va-website-d154581.html)）。
 
 ## 誰來承擔損失：六個市場的保障制度
 
@@ -147,44 +147,46 @@ California Centuryon 的崩潰顯示，從成長停滯到全面停擺可以只�
 3. [VietnamBiz〈California Fitness 已無營業會所，官網停止訪問〉（2026-11-26）](https://vietnambiz.vn/california-fitness-khong-con-co-so-nao-website-da-dung-truy-cap-2026112617166223.htm)
 4. [VietnamBiz〈California Fitness & Yoga 發生了什麼事〉（2026-09-03）](https://vietnambiz.vn/chuyen-gi-dang-xay-ra-voi-chuoi-phong-tap-california-fitness-yoga-202683001359914.htm)
 5. [CMG.ASIA 轉載 Forbes Vietnam〈Creating a "Life Enhancement" Industry〉（2017-02-22）](https://cmg.asia/creating-a-life-enhancement-industry.html)
-6. [VietnamFinance〈California Fitness 就重組發聲〉（2026-12-02）](https://vietnamfinance.vn/california-fitness-len-tieng-ve-viec-tai-cau-truc-sau-khi-dong-cua-co-so-cuoi-cung-va-website-d154581.html)
-7. [VietnamFinance〈Centuryon 在 Royal City 辦理解散〉（2026-10）](https://vietnamfinance.vn/california-fitness-tiep-tuc-bien-dong-centuryon-tai-royal-city-lam-thu-tuc-giai-the-d151848.html)
-8. [IFRS 15：Revenue from Contracts with Customers](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs15.html)
-9. [SEC：Town Sports International 10-Q（2020 年第一季）](https://www.sec.gov/Archives/edgar/data/1281774/000128177420000053/a10qq12020.htm)
-10. [香港消費者委員會 2016-04-28 新聞稿](https://www.consumer.org.hk/en/press-release/fitness)
-11. [Nhà Đầu Tư〈長期會籍的現金流壓力〉（2026-10-27）](https://nhadautu.vn/california-fitness-yoga-ap-luc-dong-tien-tu-nhung-tam-the-dai-han-d108479.html)
-12. [Tuổi Trẻ〈健身房接連關閉，長期卡會員如何受保護〉（2026-09-25）](https://tuoitre.vn/hang-loat-phong-gym-dong-cua-khach-hang-mua-the-dai-han-duoc-bao-ve-ra-sao-100260925115750174.htm)
-13. [VietnamBiz〈California Fitness 考慮重開部分會所，舊會員每月加付 59.9 萬越盾〉（2026-10-30）](https://vietnambiz.vn/california-fitness-xem-xet-phuong-an-mo-lai-mot-so-co-so-hoi-vien-cu-can-dong-them-599000-dongthang-2026103022156158.htm)
-14. [Stomp 轉載 The Straits Times〈California Fitness owes $20.8 million to 27,000 members〉（2016-08-13）](https://www.stomp.sg/singapore-seen/california-fitness-owes-208-million-to-27000-members-in-unused-gym-passes)
-15. [The Straits Times〈California Fitness liquidators' report closes door on member refunds〉（2019-04）](https://www.straitstimes.com/singapore/california-fitness-liquidators-report-closes-door-on-member-refunds-blames-management-and)
-16. [中央社〈亞力山大團訟一審〉（2022-02-16）](https://www.cna.com.tw/news/asoc/202202160138.aspx)
-17. [消基會〈歷時 14 年團訟宣判〉（2022-02-17）](https://www.consumers.org.tw/product-detail-3148737.html)
-18. [Forbes〈The Fitness Pioneer〉（2008-11）](https://www.forbes.com/global/2008/1124/028.html)
-19. [Investor.gov〈Ponzi Schemes〉](https://www.investor.gov/introduction-investing/investing-basics/glossary/ponzi-schemes)
-20. [CaféF〈CEO California 說明關閉 4 間會所的原因〉（2026-07-18）](https://cafef.vn/ceo-california-len-tieng-ve-nguyen-nhan-dong-cua-4-phong-tap-188260718104458184.chn)
-21. [BNews〈健身房關閉，會員可聯繫工貿廳保護權益〉（2026-11-01）](https://bnews.vn/phong-gym-dong-cua-hoi-vien-co-the-lien-he-so-cong-thuong-de-bao-ve-quyen-loi/442676.html)
-22. [The Straits Times〈How did California Fitness get into such bad shape〉（2016-08）](https://www.straitstimes.com/singapore/how-did-california-fitness-get-into-such-bad-shape)
-23. [VietnamFinance〈California Fitness 否認破產傳聞與增資 27 倍的痕跡〉（2026-10-02）](https://vietnamfinance.vn/california-fitness-bac-tin-pha-san-va-dau-vet-sau-cu-tang-von-gap-27-lan-d151472.html)
-24. [Kenh14〈花逾 2 億越盾買終身卡，會所關閉仍須分期付款〉（2026-11-06）](https://kenh14.vn/bo-hon-200-trieu-dong-mua-the-tap-tron-doi-khach-hang-california-fitness-yoga-roi-vao-canh-tro-treu-phong-tap-dong-cua-tien-van-phai-tra-gop-215261106114054328.chn)
-25. [運動部〈健身中心定型化契約應記載及不得記載事項〉](https://law.sports.gov.tw/LawContent.aspx?id=FL042360)
-26. [Morgan Lewis／JDSupra〈One of the largest member clubs in Asia closes〉（2016-07-28）](https://www.jdsupra.com/legalnews/one-of-the-largest-member-clubs-in-69450/)
-27. [Dân trí〈大型健身連鎖收縮：現金流與會員權益〉（2026-11-11）](https://dantri.com.vn/kinh-doanh/lan-song-thu-hep-chuoi-gym-lon-bai-toan-dong-tien-va-quyen-loi-hoi-vien-20261111111952703.htm)
-28. [Dân trí〈California Fitness & Yoga 欠稅與遲繳社保〉（2026-10-29）](https://dantri.com.vn/kinh-doanh/chuoi-california-fitness-yoga-no-thue-cham-dong-bao-hiem-hon-13-ty-dong-20261029122328922.htm)
-29. [Tuổi Trẻ News〈California Fitness & Yoga breaks silence after gym closures across Vietnam〉（2026-11-19）](https://news.tuoitre.vn/california-fitness-yoga-breaks-silence-after-gym-closures-across-vietnam-103261119161300579.htm)
-30. [NY Department of State〈Health Club Services Financial Requirements〉](https://dos.ny.gov/system/files/documents/2024/05/hlthclub.pdf)
-31. [香港消費者委員會〈預付款與零售商破產〉研究報告](https://www.consumer.org.hk/en/advocacy/study-report/chargeback-report)
-32. [Law Commission〈Consumer prepayments on retailer insolvency〉](https://lawcom.gov.uk/project/consumer-prepayments-on-retailer-insolvency/)
-33. [越南《消費者權益保護法》（19/2023/QH15）第 41 條](https://vanban.org/van-ban/luat-bao-ve-quyen-loi-nguoi-tieu-dung-2023-19-2023-qh15/dieu-41)
-34. [越南《消費者權益保護法》第 42 條](https://vanban.org/van-ban/luat-bao-ve-quyen-loi-nguoi-tieu-dung-2023-19-2023-qh15/dieu-42)
-35. [越南《消費者權益保護法》第 67 條](https://vanban.org/van-ban/luat-bao-ve-quyen-loi-nguoi-tieu-dung-2023-19-2023-qh15/dieu-67)
-36. [行政院〈健身中心聯合查核結果〉新聞稿（2025-04-18）](https://www.ey.gov.tw/Page/F7408A6FCA4B0A8A/901784ba-d134-46dd-b45b-be5e74433052)
-37. [中央社〈消保處查核 21 家健身中心〉（2025-04-18）](https://www.cna.com.tw/news/ahel/202504180139.aspx)
-38. [VnExpress〈工貿部：California 會員可起訴請求退費〉（2026-11-04）](https://vnexpress.net/bo-cong-thuong-hoi-vien-chuoi-phong-tap-california-co-the-kien-doi-hoan-phi-5140891.html)
-39. [Vietnam News〈California Fitness members advised to seek legal redress〉（2026-11-06）](https://vietnamnews.vn/economy/1803716/california-fitness-members-advised-to-seek-legal-redress-as-gym-closures-spread.html)
-40. [Thông tư 42/2025/TT-BCT：必須登記制式合約的產品清單](https://thuvienphapluat.vn/van-ban/Thuong-mai/Thong-tu-42-2025-TT-BCT-Danh-muc-san-pham-hang-hoa-dich-vu-phai-dang-ky-hop-dong-theo-mau-662145.aspx)
-41. [越南《恢復與破產法》（142/2025/QH15）第 46 條](https://vanban.org/van-ban/luat-phuc-hoi-pha-san-2025-142-2025-qh15/dieu-46)
-42. [SCMP〈Hong Kong watchdog calls for law to protect people who have paid in advance〉（2017-05-09）](https://www.scmp.com/news/hong-kong/economy/article/2093637/hong-kong-watchdog-calls-law-protect-people-who-have-paid)
-43. [Coconuts Hong Kong〈California Fitness chain ceased operations〉（2016-07-12）](https://coconuts.co/hongkong/news/california-fitness-chain-ceased-operations-morning/)
+6. 加州健身瑜珈中心有限責任公司第 1000/2026/TB-CFYC 號公告（2026-11-25；公司公告影本，會員社團流傳）
+7. [VietnamFinance〈California Fitness 就重組發聲〉（2026-12-02）](https://vietnamfinance.vn/california-fitness-len-tieng-ve-viec-tai-cau-truc-sau-khi-dong-cua-co-so-cuoi-cung-va-website-d154581.html)
+8. [CaféF〈California Fitness 就重組發聲並公布會員反映管道〉（2026-12-02）](https://cafef.vn/california-fitness-thong-bao-nong-ve-viec-tai-cau-truc-cong-bo-2-dau-moi-tiep-nhan-phan-anh-cua-hoi-vien-188261202112303466.chn)
+9. [VietnamFinance〈Centuryon 在 Royal City 辦理解散〉（2026-10）](https://vietnamfinance.vn/california-fitness-tiep-tuc-bien-dong-centuryon-tai-royal-city-lam-thu-tuc-giai-the-d151848.html)
+10. [IFRS 15：Revenue from Contracts with Customers](https://www.ifrs.org/content/dam/ifrs/publications/html-standards/english/2026/issued/ifrs15.html)
+11. [SEC：Town Sports International 10-Q（2020 年第一季）](https://www.sec.gov/Archives/edgar/data/1281774/000128177420000053/a10qq12020.htm)
+12. [香港消費者委員會 2016-04-28 新聞稿](https://www.consumer.org.hk/en/press-release/fitness)
+13. [Nhà Đầu Tư〈長期會籍的現金流壓力〉（2026-10-27）](https://nhadautu.vn/california-fitness-yoga-ap-luc-dong-tien-tu-nhung-tam-the-dai-han-d108479.html)
+14. [Tuổi Trẻ〈健身房接連關閉，長期卡會員如何受保護〉（2026-09-25）](https://tuoitre.vn/hang-loat-phong-gym-dong-cua-khach-hang-mua-the-dai-han-duoc-bao-ve-ra-sao-100260925115750174.htm)
+15. [VietnamBiz〈California Fitness 考慮重開部分會所，舊會員每月加付 59.9 萬越盾〉（2026-10-30）](https://vietnambiz.vn/california-fitness-xem-xet-phuong-an-mo-lai-mot-so-co-so-hoi-vien-cu-can-dong-them-599000-dongthang-2026103022156158.htm)
+16. [Stomp 轉載 The Straits Times〈California Fitness owes $20.8 million to 27,000 members〉（2016-08-13）](https://www.stomp.sg/singapore-seen/california-fitness-owes-208-million-to-27000-members-in-unused-gym-passes)
+17. [The Straits Times〈California Fitness liquidators' report closes door on member refunds〉（2019-04）](https://www.straitstimes.com/singapore/california-fitness-liquidators-report-closes-door-on-member-refunds-blames-management-and)
+18. [中央社〈亞力山大團訟一審〉（2022-02-16）](https://www.cna.com.tw/news/asoc/202202160138.aspx)
+19. [消基會〈歷時 14 年團訟宣判〉（2022-02-17）](https://www.consumers.org.tw/product-detail-3148737.html)
+20. [Forbes〈The Fitness Pioneer〉（2008-11）](https://www.forbes.com/global/2008/1124/028.html)
+21. [Investor.gov〈Ponzi Schemes〉](https://www.investor.gov/introduction-investing/investing-basics/glossary/ponzi-schemes)
+22. [CaféF〈CEO California 說明關閉 4 間會所的原因〉（2026-07-18）](https://cafef.vn/ceo-california-len-tieng-ve-nguyen-nhan-dong-cua-4-phong-tap-188260718104458184.chn)
+23. [BNews〈健身房關閉，會員可聯繫工貿廳保護權益〉（2026-11-01）](https://bnews.vn/phong-gym-dong-cua-hoi-vien-co-the-lien-he-so-cong-thuong-de-bao-ve-quyen-loi/442676.html)
+24. [The Straits Times〈How did California Fitness get into such bad shape〉（2016-08）](https://www.straitstimes.com/singapore/how-did-california-fitness-get-into-such-bad-shape)
+25. [VietnamFinance〈California Fitness 否認破產傳聞與增資 27 倍的痕跡〉（2026-10-02）](https://vietnamfinance.vn/california-fitness-bac-tin-pha-san-va-dau-vet-sau-cu-tang-von-gap-27-lan-d151472.html)
+26. [Kenh14〈花逾 2 億越盾買終身卡，會所關閉仍須分期付款〉（2026-11-06）](https://kenh14.vn/bo-hon-200-trieu-dong-mua-the-tap-tron-doi-khach-hang-california-fitness-yoga-roi-vao-canh-tro-treu-phong-tap-dong-cua-tien-van-phai-tra-gop-215261106114054328.chn)
+27. [運動部〈健身中心定型化契約應記載及不得記載事項〉](https://law.sports.gov.tw/LawContent.aspx?id=FL042360)
+28. [Morgan Lewis／JDSupra〈One of the largest member clubs in Asia closes〉（2016-07-28）](https://www.jdsupra.com/legalnews/one-of-the-largest-member-clubs-in-69450/)
+29. [Dân trí〈大型健身連鎖收縮：現金流與會員權益〉（2026-11-11）](https://dantri.com.vn/kinh-doanh/lan-song-thu-hep-chuoi-gym-lon-bai-toan-dong-tien-va-quyen-loi-hoi-vien-20261111111952703.htm)
+30. [Dân trí〈California Fitness & Yoga 欠稅與遲繳社保〉（2026-10-29）](https://dantri.com.vn/kinh-doanh/chuoi-california-fitness-yoga-no-thue-cham-dong-bao-hiem-hon-13-ty-dong-20261029122328922.htm)
+31. [Tuổi Trẻ News〈California Fitness & Yoga breaks silence after gym closures across Vietnam〉（2026-11-19）](https://news.tuoitre.vn/california-fitness-yoga-breaks-silence-after-gym-closures-across-vietnam-103261119161300579.htm)
+32. [NY Department of State〈Health Club Services Financial Requirements〉](https://dos.ny.gov/system/files/documents/2024/05/hlthclub.pdf)
+33. [香港消費者委員會〈預付款與零售商破產〉研究報告](https://www.consumer.org.hk/en/advocacy/study-report/chargeback-report)
+34. [Law Commission〈Consumer prepayments on retailer insolvency〉](https://lawcom.gov.uk/project/consumer-prepayments-on-retailer-insolvency/)
+35. [越南《消費者權益保護法》（19/2023/QH15）第 41 條](https://vanban.org/van-ban/luat-bao-ve-quyen-loi-nguoi-tieu-dung-2023-19-2023-qh15/dieu-41)
+36. [越南《消費者權益保護法》第 42 條](https://vanban.org/van-ban/luat-bao-ve-quyen-loi-nguoi-tieu-dung-2023-19-2023-qh15/dieu-42)
+37. [越南《消費者權益保護法》第 67 條](https://vanban.org/van-ban/luat-bao-ve-quyen-loi-nguoi-tieu-dung-2023-19-2023-qh15/dieu-67)
+38. [行政院〈健身中心聯合查核結果〉新聞稿（2025-04-18）](https://www.ey.gov.tw/Page/F7408A6FCA4B0A8A/901784ba-d134-46dd-b45b-be5e74433052)
+39. [中央社〈消保處查核 21 家健身中心〉（2025-04-18）](https://www.cna.com.tw/news/ahel/202504180139.aspx)
+40. [VnExpress〈工貿部：California 會員可起訴請求退費〉（2026-11-04）](https://vnexpress.net/bo-cong-thuong-hoi-vien-chuoi-phong-tap-california-co-the-kien-doi-hoan-phi-5140891.html)
+41. [Vietnam News〈California Fitness members advised to seek legal redress〉（2026-11-06）](https://vietnamnews.vn/economy/1803716/california-fitness-members-advised-to-seek-legal-redress-as-gym-closures-spread.html)
+42. [Thông tư 42/2025/TT-BCT：必須登記制式合約的產品清單](https://thuvienphapluat.vn/van-ban/Thuong-mai/Thong-tu-42-2025-TT-BCT-Danh-muc-san-pham-hang-hoa-dich-vu-phai-dang-ky-hop-dong-theo-mau-662145.aspx)
+43. [越南《恢復與破產法》（142/2025/QH15）第 46 條](https://vanban.org/van-ban/luat-phuc-hoi-pha-san-2025-142-2025-qh15/dieu-46)
+44. [SCMP〈Hong Kong watchdog calls for law to protect people who have paid in advance〉（2017-05-09）](https://www.scmp.com/news/hong-kong/economy/article/2093637/hong-kong-watchdog-calls-law-protect-people-who-have-paid)
+45. [Coconuts Hong Kong〈California Fitness chain ceased operations〉（2016-07-12）](https://coconuts.co/hongkong/news/california-fitness-chain-ceased-operations-morning/)
 
 ---
 

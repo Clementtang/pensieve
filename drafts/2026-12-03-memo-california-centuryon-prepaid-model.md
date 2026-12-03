@@ -12,7 +12,7 @@ related:
 
 # Research Memo: California Centuryon 倒閉與預付會員制的結構性風險
 
-> 研究備忘錄，供 Claude Code 擴寫為商業分析文。事實截止日為 2026-12-02（Asia/Saigon，UTC+7）。越南事件的時間線與債務數字來自同日完成的事件研究報告，各項已附原始媒體連結；商業模式、跨市場案例與法規部分，於 2026-12-03 另行查證。來自會員臉書社團的說法一律標示「未經證實」。
+> 研究備忘錄，供 Claude Code 擴寫為商業分析文。事實截止日為 2026-12-02（Asia/Saigon，UTC+7）。越南事件的時間線與債務數字來自同日完成的事件研究報告，各項已附原始媒體連結；商業模式、跨市場案例與法規部分，於 2026-12-03 另行查證。來自會員臉書社團的說法一律標示「未經證實」。2026-12-03 晚間後補公司第 1000/2026/TB-CFYC 號公告（2026-11-25）作為一手來源。
 
 ## 會話資訊
 
@@ -59,7 +59,7 @@ California Fitness & Yoga 在 2026 年 7 月到 11 月之間，從約 26 間會�
    - 越南的主管機關給出的救濟路徑是「可以向法院起訴」，不保證退費。
 
 5. **危機中的公司選擇「延期、轉點、改月費」，而非退費。**
-   - 7 月關店時承諾轉點與延長會籍；10 月底提出每月 59.9 萬越盾的臨時方案，沒有把退費列為明確選項；11 月 19 日與 12 月 2 日的聲明仍沒有退費辦法。
+   - 7 月關店時承諾轉點與延長會籍；10 月底提出每月 59.9 萬越盾的臨時方案，沒有把退費列為明確選項；11 月 19 日聲明、11 月 25 日第 1000/2026/TB-CFYC 號公告，以及 12 月 2 日媒體報導的粉絲專頁聲明，仍沒有退費辦法。
 
 ### 關鍵數據
 
@@ -82,7 +82,8 @@ California Fitness & Yoga 在 2026 年 7 月到 11 月之間，從約 26 間會�
 | 預付款總額 | 沒有任何官方或媒體給出未使用預付款的全國總額，也沒有經審計的 2025 至 2026 年財報 | 事件研究報告第 4、5 節（逐項查核各來源後的結論） | 2026-12-02 | 查無 |
 | 個案價格（口述） | 5 年卡約 2,000 萬越盾；30 個月套餐近 1,500 萬越盾；含 48 堂私人教練課的套餐 2,640 萬越盾，關店後仍須每月分期約 130 萬越盾；有會員稱終身會籍投入約 2 億越盾 | [Nhà Đầu Tư](https://nhadautu.vn/california-fitness-yoga-ap-luc-dong-tien-tu-nhung-tam-the-dai-han-d108479.html)、[Dân trí 11/22](https://dantri.com.vn/kinh-doanh/dien-bien-moi-nhat-tai-california-fitness-yoga-20261122100742962.htm)、[BNews](https://bnews.vn/phong-gym-dong-cua-hoi-vien-co-the-lien-he-so-cong-thuong-de-bao-ve-quyen-loi/442676.html)、[Kenh14](https://kenh14.vn/bo-hon-200-trieu-dong-mua-the-tap-tron-doi-khach-hang-california-fitness-yoga-roi-vao-canh-tro-treu-phong-tap-dong-cua-tien-van-phai-tra-gop-215261106114054328.chn) | 2026-10 至 11 | 口述（非公司確認的總盤） |
 | 危機中的方案 | 10 月底針對三個據點問卷：現有會員每月 59.9 萬越盾、新客每月 99.9 萬越盾，未使用權益可凍結或轉換，退費未列為明確選項 | [VietnamBiz](https://vietnambiz.vn/california-fitness-xem-xet-phuong-an-mo-lai-mot-so-co-so-hoi-vien-cu-can-dong-them-599000-dongthang-2026103022156158.htm)、[Dân trí 11/11](https://dantri.com.vn/kinh-doanh/lan-song-thu-hep-chuoi-gym-lon-bai-toan-dong-tien-va-quyen-loi-hoi-vien-20261111111952703.htm) | 2026-10-30 | 已證實 |
-| 官網與公司聲明 | 官網 cali.vn 自 11 月 22 日起無法訪問；12 月 2 日聲明稱領導層仍在經營、正與戰略夥伴談判重組，細節因保密與法律程序不公布 | [Dân trí](https://dantri.com.vn/kinh-doanh/dien-bien-moi-nhat-tai-california-fitness-yoga-20261122100742962.htm)、[VietnamFinance 12/2](https://vietnamfinance.vn/california-fitness-len-tieng-ve-viec-tai-cau-truc-sau-khi-dong-cua-co-so-cuoi-cung-va-website-d154581.html) | 2026-11-22、2026-12-02 | 已證實 |
+| 11 月 25 日公司公告 | 第 1000/2026/TB-CFYC 號，由加州健身瑜珈中心有限責任公司於胡志明市發出，主旨為資訊收受管道。內容道歉，稱領導層仍在經營並與戰略夥伴談判重組，細節因保密與法律程序無法公布。官方會員熱線 1900.6934，電郵 [memberrelations@cali.vn](mailto:memberrelations@cali.vn)；收件地址只收信件，不接待訪客、不辦理交易。總經理 Dane Roy Fort 簽名蓋章。會員社團流傳的 1900 69934 與公告及後續媒體引用相差一個數字，應視為筆誤。重組說法是公司主張，公告未公布條件。查無官網或新聞的公開全文連結 | 公司公告影本（會員社團流傳）；媒體 12 月 2 日報導粉絲專頁相近聲明見 [VietnamFinance](https://vietnamfinance.vn/california-fitness-len-tieng-ve-viec-tai-cau-truc-sau-khi-dong-cua-co-so-cuoi-cung-va-website-d154581.html)、[CaféF](https://cafef.vn/california-fitness-thong-bao-nong-ve-viec-tai-cau-truc-cong-bo-2-dau-moi-tiep-nhan-phan-anh-cua-hoi-vien-188261202112303466.chn) | 2026-11-25 | 一手公告（影本） |
+| 官網與公司聲明 | 官網 cali.vn 自 11 月 22 日起無法訪問；12 月 2 日媒體報導官方粉絲專頁再發聲明，內容與 11 月 25 日第 1000/2026/TB-CFYC 號公告高度重疊：領導層仍在經營、正與戰略夥伴談判重組，細節因保密與法律程序不公布 | [Dân trí](https://dantri.com.vn/kinh-doanh/dien-bien-moi-nhat-tai-california-fitness-yoga-20261122100742962.htm)、[VietnamFinance 12/2](https://vietnamfinance.vn/california-fitness-len-tieng-ve-viec-tai-cau-truc-sau-khi-dong-cua-co-so-cuoi-cung-va-website-d154581.html) | 2026-11-22、2026-12-02 | 已證實 |
 | 法律狀態 | 查無法院破產裁定；高端品牌 Centuryon 的獨立法人在登記門戶顯示「正在辦理解散手續」 | [VietnamBiz](https://vietnambiz.vn/california-fitness-giai-the-chi-nhanh-co-12-nam-hoat-dong-tai-ha-noi-2026101210814283.htm)、[VietnamFinance](https://vietnamfinance.vn/california-fitness-tiep-tuc-bien-dong-centuryon-tai-royal-city-lam-thu-tuc-giai-the-d151848.html) | 2026-10 | 已證實 |
 | 主管機關 | 國家競爭委員會於 11 月 4 日指導：會員可向法院起訴請求解約退費；制式合約的 VIAC 仲裁條款不阻止消費者改選法院；是否退、退多少由法院決定 | [VnExpress](https://vnexpress.net/bo-cong-thuong-hoi-vien-chuoi-phong-tap-california-co-the-kien-doi-hoan-phi-5140891.html)、[Vietnam News](https://vietnamnews.vn/economy/1803716/california-fitness-members-advised-to-seek-legal-redress-as-gym-closures-spread.html) | 2026-11-04 | 已證實 |
 
@@ -279,6 +280,8 @@ IFRS 15 將合約負債定義為「企業已收到對價（或對價已到期）
 
 ### 越南事件（事件研究報告所列的原始媒體）
 
+- 加州健身瑜珈中心有限責任公司第 1000/2026/TB-CFYC 號公告（2026-11-25；公司公告影本，會員社團流傳）- 官方資訊收受管道、熱線 1900.6934、重組主張（未公布條件）
+
 - [VietnamBiz 2026-09-03：California Fitness & Yoga 發生了什麼事](https://vietnambiz.vn/chuyen-gi-dang-xay-ra-voi-chuoi-phong-tap-california-fitness-yoga-202683001359914.htm) - 據點數、競爭、FLG 與 Ever Smart 的所有權
 - [Nhà Đầu Tư 2026-10-27：長期會籍的現金流壓力](https://nhadautu.vn/california-fitness-yoga-ap-luc-dong-tien-tu-nhung-tam-the-dai-han-d108479.html) - 預付模型、5 年卡價格、評論者看法
 - [VietnamFinance 2026-10-02：破產傳聞與增資 27 倍](https://vietnamfinance.vn/california-fitness-bac-tin-pha-san-va-dau-vet-sau-cu-tang-von-gap-27-lan-d151472.html) - 股權、增資與公司否認破產
@@ -354,7 +357,7 @@ IFRS 15 將合約負債定義為「企業已收到對價（或對價已到期）
 1. **預付款總額：** 越南沒有官方或媒體給出的全國未使用預付款總額、受影響會員人數，也沒有經審計的 2025 至 2026 年財報。文章不得推估總額。
 2. **所有權鏈：** Ever Smart Assets Limited 是否為 FLG 的買方、交易價格、5,377.52 億越盾增資是否實繳，公開來源均未證實。FLG 出售越南業務的時點，有「2024-06-30 財年之後」與「截至 2025 年 6 月財年確認」兩種寫法，不宜寫成單一月份。Mizuho 投資年份也有 2013 與 2014 兩種寫法。
 3. **會員社團指控：** 見上方「未經證實」表，全部不得當成事實。
-4. **法律後續：** 截至 2026-12-02，查無法院判決、集體訴訟、強制退費命令，也查無公安對公司本身立案的公開報道。公司稱配合公安查證的對象是不實資訊與冒充行為。文章寫作前請重查是否有新進展，並對照 11 月 19 日與 12 月 2 日的公司聲明。
+4. **法律後續：** 截至 2026-12-02，查無法院判決、集體訴訟、強制退費命令，也查無公安對公司本身立案的公開報道。公司稱配合公安查證的對象是不實資訊與冒充行為。文章寫作前請重查是否有新進展，並對照 11 月 19 日聲明、11 月 25 日第 1000/2026/TB-CFYC 號公告，以及 12 月 2 日媒體報導的粉絲專頁聲明。
 5. **是否違反第 41 條第 3 款：** 報道稱 Bình Dương Square 於 11 月 15 日只提前數小時通知，法律要求至少提前 3 個工作日（不可抗力除外）。是否違法需主管機關或法院認定，文章不應下結論。
 6. **清償順位：** 會員預付款債權在越南 2025 年新法下的歸類，本備忘為解讀，需法律專業確認。目前也沒有破產程序。
 7. **香港停業日期：** Coconuts 的文章發布於 2016-07-12 並稱當天停業，Morgan Lewis 的文章寫香港於 7 月 15 日關閉全部分店，兩者不一致。文章若寫確切日期，需再查一手報道；寫「2016 年 7 月中旬」可避開。
