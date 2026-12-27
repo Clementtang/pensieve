@@ -23,6 +23,9 @@ on:
       - "docs/public/images/**" # 文章圖片變更也要觸發同步（只改圖也發布）
   workflow_dispatch: # 允許手動觸發，方便補發或重跑
 
+permissions:
+  contents: read
+
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -31,13 +34,16 @@ jobs:
         uses: actions/checkout@v5
         with:
           path: pensieve
+          persist-credentials: false
 
+      # 這裡刻意不帶 token（Multivac42 是公開 repo）。
+      # 第三方套件會在後續步驟執行，token 只交給最後的 push 步驟。
       - name: Checkout Multivac42
         uses: actions/checkout@v5
         with:
           repository: ${{ vars.MULTIVAC_REPO }}
-          token: ${{ secrets.MULTIVAC_PUBLISH_TOKEN }}
           path: multivac42
+          persist-credentials: false
 
       - name: Setup Node
         uses: actions/setup-node@v5
@@ -48,7 +54,7 @@ jobs:
 
       - name: Install dependencies
         working-directory: pensieve
-        run: npm ci
+        run: npm ci --ignore-scripts
 
       # --auto-commit 會在 multivac42 執行 git commit，需先設定 commit 身分
       - name: Configure git for Multivac42
@@ -66,4 +72,7 @@ jobs:
       # 若沒有新文章，腳本不會產生 commit，push 會是 "up-to-date"，不影響結果
       - name: Push to Multivac42
         working-directory: multivac42
-        run: git push
+        env:
+          PUBLISH_TOKEN: ${{ secrets.MULTIVAC_PUBLISH_TOKEN }}
+        run: |
+          git -c credential.helper='!f() { echo username=x-access-token; echo "password=$PUBLISH_TOKEN"; }; f' push
